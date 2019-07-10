@@ -2,6 +2,6 @@
 <summary>robertpolak1968.github.io</summary>
 
   * [Home](Home)
-  * [About](About)
+  * [Architecture](Architecture)
 
  </details>
