@@ -4,4 +4,5 @@
 `Skype:` robertpolakorl  
 `Address:` No. 1 Cluain Reidh, Ballymakeera, Macroom, P12 AC80, Co. Cork  
 
- <a href="http://example.com/" target="_blank">Hello, world!</a>
+ <a href="http://cso.ie/" target="_blank">cso.ie</a>
+[adjustable](http://google.com "Giiidd"){:target="_blank"}
